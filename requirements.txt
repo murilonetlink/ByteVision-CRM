@@ -1,0 +1,3 @@
+supabase
+dotenv
+flask
